@@ -1,0 +1,19 @@
+*{
+    background-color:#283437;
+    color: white;
+    box-sizing: border-box;
+}
+#refresh-btn{
+    margin-left:10px;
+    width: 60px;
+    height: 60px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background-color: darkgray;
+}
+
+#image{
+    width: 64px;
+    heght: 64px;
+}
+
